@@ -1,0 +1,1692 @@
+{
+  "volume": {
+    "number": 39,
+    "repo": "engineering-mysteries-archive-39",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-39.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-Archive-39.zip",
+    "zip_sha256": "d72e818b9eeb37e0b7ac213b565920018f43b67f6d75813ba900f9f445ab73b5",
+    "zip_bytes": 411268357,
+    "source_bytes": 411139072,
+    "release_bytes": 810556473,
+    "files": 130,
+    "episodes": [
+      389,
+      390,
+      391,
+      392,
+      393,
+      394,
+      395,
+      396,
+      397,
+      398,
+      399,
+      400,
+      401,
+      402,
+      403,
+      404,
+      405,
+      406,
+      407,
+      408,
+      409,
+      410,
+      411,
+      412
+    ]
+  },
+  "episodes": [
+    {
+      "number": 389,
+      "title": "How Train Wheels Grip an Axle Without Separate Fasteners",
+      "description": "Real documented photographs and clearly labelled conceptual illustrations explain the engineering behind this story.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 23776709,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-389-Captions.srt",
+          "role": "captions",
+          "size": 3102,
+          "sha256": "89a0e412ef4eedac89f86b5576218a9aef3f94c410b684dc0e8762d90de6be81",
+          "episode": 389,
+          "zip_path": "389/Engineering-Mysteries-389-Captions.srt",
+          "url": "media/389/Engineering-Mysteries-389-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-389-Credits.txt",
+          "role": "credits",
+          "size": 4288,
+          "sha256": "577d70578f82b3b628d4a9193a43d15824b0262a30bdbf3aa8770525bfc6e986",
+          "episode": 389,
+          "zip_path": "389/Engineering-Mysteries-389-Credits.txt",
+          "url": "media/389/Engineering-Mysteries-389-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-389-How-Railway-Wheelsets-Grip-Axles.mp4",
+          "role": "video",
+          "size": 23069451,
+          "sha256": "b32737f93c961aeb3dc16946d61fb773a758812f52fd27de268ab313dbab012f",
+          "episode": 389,
+          "zip_path": "389/Engineering-Mysteries-389-How-Railway-Wheelsets-Grip-Axles.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-389-How-Railway-Wheelsets-Grip-Axles.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-389-Narration.txt",
+          "role": "narration",
+          "size": 1799,
+          "sha256": "e653a4c0b10216d7df62918154d903117ee8e9147691ee0036f5f15edcd7bac4",
+          "episode": 389,
+          "zip_path": "389/Engineering-Mysteries-389-Narration.txt",
+          "url": "media/389/Engineering-Mysteries-389-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-389-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 693970,
+          "sha256": "8b1133fdf1529a4712c43b4bda0352c45ffb26ef0bf4b55c082db4775244d38b",
+          "episode": 389,
+          "zip_path": "389/Engineering-Mysteries-389-Thumbnail.jpg",
+          "url": "media/389/Engineering-Mysteries-389-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-389-YouTube.txt",
+          "role": "youtube",
+          "size": 4099,
+          "sha256": "1de4e4db52db4322b6e34d918b99dd90dabeb45dd43b0187b7a69e29f3e81c17",
+          "episode": 389,
+          "zip_path": "389/Engineering-Mysteries-389-YouTube.txt",
+          "url": "media/389/Engineering-Mysteries-389-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-389-How-Railway-Wheelsets-Grip-Axles.mp4",
+      "sha256": "b32737f93c961aeb3dc16946d61fb773a758812f52fd27de268ab313dbab012f",
+      "bytes": 23069451,
+      "thumbnail": "media/389/Engineering-Mysteries-389-Thumbnail.jpg"
+    },
+    {
+      "number": 390,
+      "title": "China: Why Guangzhou Built a Bridge With a Leaning Arch",
+      "description": "Real documented photographs and clearly labelled conceptual illustrations explain the engineering behind this story.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 20667964,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-390-Captions.srt",
+          "role": "captions",
+          "size": 2867,
+          "sha256": "9233c4f4e1ab004c63543d3966b382d5548ea431e7b32dfcca2ff16d1d9aa14f",
+          "episode": 390,
+          "zip_path": "390/Engineering-Mysteries-390-Captions.srt",
+          "url": "media/390/Engineering-Mysteries-390-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-390-China-Haixin-Bridge-Leaning-Arch.mp4",
+          "role": "video",
+          "size": 19857059,
+          "sha256": "06a025466f97e91212c6da24e48950252c2ac06cde138c8b8749ad74924bbe11",
+          "episode": 390,
+          "zip_path": "390/Engineering-Mysteries-390-China-Haixin-Bridge-Leaning-Arch.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-390-China-Haixin-Bridge-Leaning-Arch.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-390-Credits.txt",
+          "role": "credits",
+          "size": 3026,
+          "sha256": "cce22e0b93083eceb56c8855adc1e83ba7b04296977c4d2922a094f5729fc849",
+          "episode": 390,
+          "zip_path": "390/Engineering-Mysteries-390-Credits.txt",
+          "url": "media/390/Engineering-Mysteries-390-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-390-Narration.txt",
+          "role": "narration",
+          "size": 1734,
+          "sha256": "10bd1296b53bc700747d5fb3e7824caa255eb169645b92c0b2e258459debe117",
+          "episode": 390,
+          "zip_path": "390/Engineering-Mysteries-390-Narration.txt",
+          "url": "media/390/Engineering-Mysteries-390-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-390-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 800440,
+          "sha256": "f6bf24705568fb3a34e6b8ee34cba581d3ec3709a10264ce0e8ded7bb9f9dc7a",
+          "episode": 390,
+          "zip_path": "390/Engineering-Mysteries-390-Thumbnail.jpg",
+          "url": "media/390/Engineering-Mysteries-390-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-390-YouTube.txt",
+          "role": "youtube",
+          "size": 2838,
+          "sha256": "5a8d3f1e1491a5271ff23b19738e085ac5dd04f22ff1a19db3a82f0be940c092",
+          "episode": 390,
+          "zip_path": "390/Engineering-Mysteries-390-YouTube.txt",
+          "url": "media/390/Engineering-Mysteries-390-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-390-China-Haixin-Bridge-Leaning-Arch.mp4",
+      "sha256": "06a025466f97e91212c6da24e48950252c2ac06cde138c8b8749ad74924bbe11",
+      "bytes": 19857059,
+      "thumbnail": "media/390/Engineering-Mysteries-390-Thumbnail.jpg"
+    },
+    {
+      "number": 391,
+      "title": "Why Car Tyres Have Grooves That Move Water",
+      "description": "How circumferential and lateral tyre tread channels help move water away from road contact, illustrated with real tyres, rain photography, a NHTSA technical illustration and labelled explanatory diagrams. No claim that any tread can eliminate aquaplaning.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 8992569,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-391-Why-Car-Tyres-Have-Grooves-That-Move-Water-Captions.srt",
+          "role": "captions",
+          "size": 3053,
+          "sha256": "a0a34c1ce2fc59ac4cedf72546484bfa14163258fb630f59d61c3dba36daa07d",
+          "episode": 391,
+          "zip_path": "391/Engineering-Mysteries-391-Why-Car-Tyres-Have-Grooves-That-Move-Water-Captions.srt",
+          "url": "media/391/Engineering-Mysteries-391-Why-Car-Tyres-Have-Grooves-That-Move-Water-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-391-Why-Car-Tyres-Have-Grooves-That-Move-Water-Credits.txt",
+          "role": "credits",
+          "size": 1554,
+          "sha256": "265e5ab6614ad7309d2597722654d8e7a297d81daa34b6bdd1991fe2baf16db1",
+          "episode": 391,
+          "zip_path": "391/Engineering-Mysteries-391-Why-Car-Tyres-Have-Grooves-That-Move-Water-Credits.txt",
+          "url": "media/391/Engineering-Mysteries-391-Why-Car-Tyres-Have-Grooves-That-Move-Water-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-391-Why-Car-Tyres-Have-Grooves-That-Move-Water-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 346933,
+          "sha256": "547fd41ca17aed19d0e668dd0555dc8fec7033ece9f82c4c9ec044fe5f8830fe",
+          "episode": 391,
+          "zip_path": "391/Engineering-Mysteries-391-Why-Car-Tyres-Have-Grooves-That-Move-Water-Thumbnail.jpg",
+          "url": "media/391/Engineering-Mysteries-391-Why-Car-Tyres-Have-Grooves-That-Move-Water-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-391-Why-Car-Tyres-Have-Grooves-That-Move-Water-YouTube.txt",
+          "role": "youtube",
+          "size": 1910,
+          "sha256": "786a02f08fdfa7ec75e2517cd8878f3799b7fd75e67b5ec4589c2324634b2b35",
+          "episode": 391,
+          "zip_path": "391/Engineering-Mysteries-391-Why-Car-Tyres-Have-Grooves-That-Move-Water-YouTube.txt",
+          "url": "media/391/Engineering-Mysteries-391-Why-Car-Tyres-Have-Grooves-That-Move-Water-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-391-Why-Car-Tyres-Have-Grooves-That-Move-Water.mp4",
+          "role": "video",
+          "size": 8639119,
+          "sha256": "bae02d5c6f2bff0c696e3f9d3bee893b35593fe2d79b069feb76756f3b684e15",
+          "episode": 391,
+          "zip_path": "391/Engineering-Mysteries-391-Why-Car-Tyres-Have-Grooves-That-Move-Water.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-391-Why-Car-Tyres-Have-Grooves-That-Move-Water.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-391-Why-Car-Tyres-Have-Grooves-That-Move-Water.mp4",
+      "sha256": "bae02d5c6f2bff0c696e3f9d3bee893b35593fe2d79b069feb76756f3b684e15",
+      "bytes": 8639119,
+      "thumbnail": "media/391/Engineering-Mysteries-391-Why-Car-Tyres-Have-Grooves-That-Move-Water-Thumbnail.jpg"
+    },
+    {
+      "number": 392,
+      "title": "How Rubber O-Rings Are Made to Create Fluid Seals",
+      "description": "How rubber O-rings are formed, cured, deflashed and checked for fluid sealing. Real elastomer O-rings and industry seal examples accompany original explanatory diagrams and a labelled technical seal illustration.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 8488265,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-392-How-Rubber-O-Rings-Are-Made-to-Create-Fluid-Seals-Captions.srt",
+          "role": "captions",
+          "size": 3447,
+          "sha256": "f906ae78dc5bb6bd0122c5cc4a788dd85cc2532a027b04f30b96270f859e7df6",
+          "episode": 392,
+          "zip_path": "392/Engineering-Mysteries-392-How-Rubber-O-Rings-Are-Made-to-Create-Fluid-Seals-Captions.srt",
+          "url": "media/392/Engineering-Mysteries-392-How-Rubber-O-Rings-Are-Made-to-Create-Fluid-Seals-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-392-How-Rubber-O-Rings-Are-Made-to-Create-Fluid-Seals-Credits.txt",
+          "role": "credits",
+          "size": 1999,
+          "sha256": "214208628322e293bfa7c6e100f5cb5504af7d253f1e5cc889ff5d90ac6bee18",
+          "episode": 392,
+          "zip_path": "392/Engineering-Mysteries-392-How-Rubber-O-Rings-Are-Made-to-Create-Fluid-Seals-Credits.txt",
+          "url": "media/392/Engineering-Mysteries-392-How-Rubber-O-Rings-Are-Made-to-Create-Fluid-Seals-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-392-How-Rubber-O-Rings-Are-Made-to-Create-Fluid-Seals-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 335318,
+          "sha256": "85adf9b841f8cbde4ecf73968c4d61fb77c671d32fc4a76b85aa538190cfc7f9",
+          "episode": 392,
+          "zip_path": "392/Engineering-Mysteries-392-How-Rubber-O-Rings-Are-Made-to-Create-Fluid-Seals-Thumbnail.jpg",
+          "url": "media/392/Engineering-Mysteries-392-How-Rubber-O-Rings-Are-Made-to-Create-Fluid-Seals-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-392-How-Rubber-O-Rings-Are-Made-to-Create-Fluid-Seals-YouTube.txt",
+          "role": "youtube",
+          "size": 2319,
+          "sha256": "8cd2f294c5b70f515326a2f253e1f580641d1ec2a4eaccf1da6a2293b2da48dc",
+          "episode": 392,
+          "zip_path": "392/Engineering-Mysteries-392-How-Rubber-O-Rings-Are-Made-to-Create-Fluid-Seals-YouTube.txt",
+          "url": "media/392/Engineering-Mysteries-392-How-Rubber-O-Rings-Are-Made-to-Create-Fluid-Seals-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-392-How-Rubber-O-Rings-Are-Made-to-Create-Fluid-Seals.mp4",
+          "role": "video",
+          "size": 8145182,
+          "sha256": "f561c42f23a81b3023756f393db0add087b7fe41d5c9c83ff4fa7e5984f22138",
+          "episode": 392,
+          "zip_path": "392/Engineering-Mysteries-392-How-Rubber-O-Rings-Are-Made-to-Create-Fluid-Seals.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-392-How-Rubber-O-Rings-Are-Made-to-Create-Fluid-Seals.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-392-How-Rubber-O-Rings-Are-Made-to-Create-Fluid-Seals.mp4",
+      "sha256": "f561c42f23a81b3023756f393db0add087b7fe41d5c9c83ff4fa7e5984f22138",
+      "bytes": 8145182,
+      "thumbnail": "media/392/Engineering-Mysteries-392-How-Rubber-O-Rings-Are-Made-to-Create-Fluid-Seals-Thumbnail.jpg"
+    },
+    {
+      "number": 393,
+      "title": "How Fungal Mycelium Grows Into Protective Packaging",
+      "description": "How mycelium binds agricultural plant particles into moulded protective packaging. Actual mycelium packaging, prototype and published research visuals accompany original explanatory diagrams. Industrial process overview, not a cultivation tutorial.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 10247841,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-393-How-Fungal-Mycelium-Grows-Into-Protective-Packaging-Captions.srt",
+          "role": "captions",
+          "size": 3292,
+          "sha256": "bb5c5555e7dfd50c08042cc54a1163b4ce55e47724ed0627fc3c791cd272e74b",
+          "episode": 393,
+          "zip_path": "393/Engineering-Mysteries-393-How-Fungal-Mycelium-Grows-Into-Protective-Packaging-Captions.srt",
+          "url": "media/393/Engineering-Mysteries-393-How-Fungal-Mycelium-Grows-Into-Protective-Packaging-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-393-How-Fungal-Mycelium-Grows-Into-Protective-Packaging-Credits.txt",
+          "role": "credits",
+          "size": 1905,
+          "sha256": "d3bbf74deb504678e1820d212708cbdbbce5a5a9768171c386131cee5206213b",
+          "episode": 393,
+          "zip_path": "393/Engineering-Mysteries-393-How-Fungal-Mycelium-Grows-Into-Protective-Packaging-Credits.txt",
+          "url": "media/393/Engineering-Mysteries-393-How-Fungal-Mycelium-Grows-Into-Protective-Packaging-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-393-How-Fungal-Mycelium-Grows-Into-Protective-Packaging-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 436816,
+          "sha256": "a3efac432546c4507697573910af4e29661261e9d0e00c2e6d7c01c78a9146f9",
+          "episode": 393,
+          "zip_path": "393/Engineering-Mysteries-393-How-Fungal-Mycelium-Grows-Into-Protective-Packaging-Thumbnail.jpg",
+          "url": "media/393/Engineering-Mysteries-393-How-Fungal-Mycelium-Grows-Into-Protective-Packaging-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-393-How-Fungal-Mycelium-Grows-Into-Protective-Packaging-YouTube.txt",
+          "role": "youtube",
+          "size": 2263,
+          "sha256": "02eb8687a8978549b6d886c9426a7879122885255547eee1c2e0cd8c3e5b6b49",
+          "episode": 393,
+          "zip_path": "393/Engineering-Mysteries-393-How-Fungal-Mycelium-Grows-Into-Protective-Packaging-YouTube.txt",
+          "url": "media/393/Engineering-Mysteries-393-How-Fungal-Mycelium-Grows-Into-Protective-Packaging-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-393-How-Fungal-Mycelium-Grows-Into-Protective-Packaging.mp4",
+          "role": "video",
+          "size": 9803565,
+          "sha256": "1736bf58731c5d13421b8ca79cb9cc5f742e8dab838be6d3d685808b7eb83cb8",
+          "episode": 393,
+          "zip_path": "393/Engineering-Mysteries-393-How-Fungal-Mycelium-Grows-Into-Protective-Packaging.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-393-How-Fungal-Mycelium-Grows-Into-Protective-Packaging.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-393-How-Fungal-Mycelium-Grows-Into-Protective-Packaging.mp4",
+      "sha256": "1736bf58731c5d13421b8ca79cb9cc5f742e8dab838be6d3d685808b7eb83cb8",
+      "bytes": 9803565,
+      "thumbnail": "media/393/Engineering-Mysteries-393-How-Fungal-Mycelium-Grows-Into-Protective-Packaging-Thumbnail.jpg"
+    },
+    {
+      "number": 394,
+      "title": "Why Railway Crossings Use Layers of Safety",
+      "description": "How active and passive railway crossing warnings, fail-safe design principles, maintenance and responsible road-user behaviour support safety. Actual crossings in Japan, USA, France and Botswana accompany non-operational safety diagrams. No circuitry or bypass details.",
+      "category": "Transport",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 13591043,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-394-Why-Railway-Crossings-Use-Layers-of-Safety-Captions.srt",
+          "role": "captions",
+          "size": 3256,
+          "sha256": "361e0fa5ef3ab6a1c614242aa0ec03c81e6d7db687d1daf5213bda5aeb1cf7a7",
+          "episode": 394,
+          "zip_path": "394/Engineering-Mysteries-394-Why-Railway-Crossings-Use-Layers-of-Safety-Captions.srt",
+          "url": "media/394/Engineering-Mysteries-394-Why-Railway-Crossings-Use-Layers-of-Safety-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-394-Why-Railway-Crossings-Use-Layers-of-Safety-Credits.txt",
+          "role": "credits",
+          "size": 1703,
+          "sha256": "6b1521a386482151b8c9418ce39776927d9b72a65c77e75478af284d260a1cb8",
+          "episode": 394,
+          "zip_path": "394/Engineering-Mysteries-394-Why-Railway-Crossings-Use-Layers-of-Safety-Credits.txt",
+          "url": "media/394/Engineering-Mysteries-394-Why-Railway-Crossings-Use-Layers-of-Safety-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-394-Why-Railway-Crossings-Use-Layers-of-Safety-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 667239,
+          "sha256": "98b259aba8c74d0e5c7a84ab7a3416d864b684ef57363e5cc31076d97bc41773",
+          "episode": 394,
+          "zip_path": "394/Engineering-Mysteries-394-Why-Railway-Crossings-Use-Layers-of-Safety-Thumbnail.jpg",
+          "url": "media/394/Engineering-Mysteries-394-Why-Railway-Crossings-Use-Layers-of-Safety-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-394-Why-Railway-Crossings-Use-Layers-of-Safety-YouTube.txt",
+          "role": "youtube",
+          "size": 2073,
+          "sha256": "ba3d0f30b12d401adc25f0458874aa2b54d42088efdca3a9fd253d82caee7c31",
+          "episode": 394,
+          "zip_path": "394/Engineering-Mysteries-394-Why-Railway-Crossings-Use-Layers-of-Safety-YouTube.txt",
+          "url": "media/394/Engineering-Mysteries-394-Why-Railway-Crossings-Use-Layers-of-Safety-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-394-Why-Railway-Crossings-Use-Layers-of-Safety.mp4",
+          "role": "video",
+          "size": 12916772,
+          "sha256": "5f4fcfed41f337f2c97a1b166c444e30c1d144ddece2e7107de5b107f65829fe",
+          "episode": 394,
+          "zip_path": "394/Engineering-Mysteries-394-Why-Railway-Crossings-Use-Layers-of-Safety.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-394-Why-Railway-Crossings-Use-Layers-of-Safety.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-394-Why-Railway-Crossings-Use-Layers-of-Safety.mp4",
+      "sha256": "5f4fcfed41f337f2c97a1b166c444e30c1d144ddece2e7107de5b107f65829fe",
+      "bytes": 12916772,
+      "thumbnail": "media/394/Engineering-Mysteries-394-Why-Railway-Crossings-Use-Layers-of-Safety-Thumbnail.jpg"
+    },
+    {
+      "number": 395,
+      "title": "China: How Canton Tower Was Built With an Open Steel Lattice",
+      "description": "Canton Tower’s outer structural lattice, concrete core and coordinated geometry are explained through original conceptual diagrams and authentic exterior and construction photographs. Architectural credit: Canton Tower, Information Based Architecture (Mark Hemel and Barbara Kuit), and Arup. Chinese public-place freedom of panorama; design discussion is credited.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 9367690,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-395-China-How-Canton-Tower-Was-Built-With-an-Open-Steel-Lattice-Captions.srt",
+          "role": "captions",
+          "size": 3486,
+          "sha256": "31a23932ae2958899eb666a0411d3bc4265a3d2b73d5d44e9d44c18f8728243e",
+          "episode": 395,
+          "zip_path": "395/Engineering-Mysteries-395-China-How-Canton-Tower-Was-Built-With-an-Open-Steel-Lattice-Captions.srt",
+          "url": "media/395/Engineering-Mysteries-395-China-How-Canton-Tower-Was-Built-With-an-Open-Steel-Lattice-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-395-China-How-Canton-Tower-Was-Built-With-an-Open-Steel-Lattice-Credits.txt",
+          "role": "credits",
+          "size": 2348,
+          "sha256": "d40c0026c95fbbf30f3371b09952876032d7e0b698b8337dcdc9c4f500416e5c",
+          "episode": 395,
+          "zip_path": "395/Engineering-Mysteries-395-China-How-Canton-Tower-Was-Built-With-an-Open-Steel-Lattice-Credits.txt",
+          "url": "media/395/Engineering-Mysteries-395-China-How-Canton-Tower-Was-Built-With-an-Open-Steel-Lattice-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-395-China-How-Canton-Tower-Was-Built-With-an-Open-Steel-Lattice-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 334216,
+          "sha256": "7d4796ef4933ce1b21a32fdc4168d87ee9aece99bff33a7a967828b55dd88667",
+          "episode": 395,
+          "zip_path": "395/Engineering-Mysteries-395-China-How-Canton-Tower-Was-Built-With-an-Open-Steel-Lattice-Thumbnail.jpg",
+          "url": "media/395/Engineering-Mysteries-395-China-How-Canton-Tower-Was-Built-With-an-Open-Steel-Lattice-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-395-China-How-Canton-Tower-Was-Built-With-an-Open-Steel-Lattice-YouTube.txt",
+          "role": "youtube",
+          "size": 2833,
+          "sha256": "06c3127f312e9fbcd0563f314ffeb6b641c01997e405ea548b070011095277c3",
+          "episode": 395,
+          "zip_path": "395/Engineering-Mysteries-395-China-How-Canton-Tower-Was-Built-With-an-Open-Steel-Lattice-YouTube.txt",
+          "url": "media/395/Engineering-Mysteries-395-China-How-Canton-Tower-Was-Built-With-an-Open-Steel-Lattice-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-395-China-How-Canton-Tower-Was-Built-With-an-Open-Steel-Lattice.mp4",
+          "role": "video",
+          "size": 9024807,
+          "sha256": "d995105216f6355008dd3bc59d946b2d4871d060aabda5874c4c7e5d9471a510",
+          "episode": 395,
+          "zip_path": "395/Engineering-Mysteries-395-China-How-Canton-Tower-Was-Built-With-an-Open-Steel-Lattice.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-395-China-How-Canton-Tower-Was-Built-With-an-Open-Steel-Lattice.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-395-China-How-Canton-Tower-Was-Built-With-an-Open-Steel-Lattice.mp4",
+      "sha256": "d995105216f6355008dd3bc59d946b2d4871d060aabda5874c4c7e5d9471a510",
+      "bytes": 9024807,
+      "thumbnail": "media/395/Engineering-Mysteries-395-China-How-Canton-Tower-Was-Built-With-an-Open-Steel-Lattice-Thumbnail.jpg"
+    },
+    {
+      "number": 396,
+      "title": "Why a Compression Pipe Fitting Seals Without Glue",
+      "description": "The general ferrule-based compression fitting principle: threaded components supply force, and mechanical compression at the matching interface forms the seal. Actual fittings and household plumbing accompany simplified diagrams; not an installation guide.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 7412509,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-396-Why-a-Compression-Pipe-Fitting-Seals-Without-Glue-Captions.srt",
+          "role": "captions",
+          "size": 3295,
+          "sha256": "bad11dd6bc6a1364c359435d820143fb9b4a78fdf4710d62fd5382a78f1c391f",
+          "episode": 396,
+          "zip_path": "396/Engineering-Mysteries-396-Why-a-Compression-Pipe-Fitting-Seals-Without-Glue-Captions.srt",
+          "url": "media/396/Engineering-Mysteries-396-Why-a-Compression-Pipe-Fitting-Seals-Without-Glue-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-396-Why-a-Compression-Pipe-Fitting-Seals-Without-Glue-Credits.txt",
+          "role": "credits",
+          "size": 1560,
+          "sha256": "463f95dda33d3f31a99bacf198758ef77592ce0899179ec9f30ae353962b2897",
+          "episode": 396,
+          "zip_path": "396/Engineering-Mysteries-396-Why-a-Compression-Pipe-Fitting-Seals-Without-Glue-Credits.txt",
+          "url": "media/396/Engineering-Mysteries-396-Why-a-Compression-Pipe-Fitting-Seals-Without-Glue-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-396-Why-a-Compression-Pipe-Fitting-Seals-Without-Glue-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 267137,
+          "sha256": "11b8c92b092d03dcf96b03ffc0b4c4140cb27ceb4fb3cd6451b865d5e9bcd288",
+          "episode": 396,
+          "zip_path": "396/Engineering-Mysteries-396-Why-a-Compression-Pipe-Fitting-Seals-Without-Glue-Thumbnail.jpg",
+          "url": "media/396/Engineering-Mysteries-396-Why-a-Compression-Pipe-Fitting-Seals-Without-Glue-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-396-Why-a-Compression-Pipe-Fitting-Seals-Without-Glue-YouTube.txt",
+          "role": "youtube",
+          "size": 1924,
+          "sha256": "e660554b041a6814e431701a1888acfb1bbbef4e3769aea60ece44ad04f529fe",
+          "episode": 396,
+          "zip_path": "396/Engineering-Mysteries-396-Why-a-Compression-Pipe-Fitting-Seals-Without-Glue-YouTube.txt",
+          "url": "media/396/Engineering-Mysteries-396-Why-a-Compression-Pipe-Fitting-Seals-Without-Glue-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-396-Why-a-Compression-Pipe-Fitting-Seals-Without-Glue.mp4",
+          "role": "video",
+          "size": 7138593,
+          "sha256": "b03a4661f3d35cbf98f7d48f07be9b37104baefa858cbb2a1deff8f692efabf3",
+          "episode": 396,
+          "zip_path": "396/Engineering-Mysteries-396-Why-a-Compression-Pipe-Fitting-Seals-Without-Glue.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-396-Why-a-Compression-Pipe-Fitting-Seals-Without-Glue.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-396-Why-a-Compression-Pipe-Fitting-Seals-Without-Glue.mp4",
+      "sha256": "b03a4661f3d35cbf98f7d48f07be9b37104baefa858cbb2a1deff8f692efabf3",
+      "bytes": 7138593,
+      "thumbnail": "media/396/Engineering-Mysteries-396-Why-a-Compression-Pipe-Fitting-Seals-Without-Glue-Thumbnail.jpg"
+    },
+    {
+      "number": 397,
+      "title": "How Sliding Matchbox Cartons Are Made",
+      "description": "How two paperboard parts become the sliding matchbox carton. Actual matchbox packaging and a clearly labelled general carton-production photograph accompany explanatory diagrams about paperboard cutting, creasing, folding and fit. No ignition chemistry or match production.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 9363566,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-397-How-Sliding-Matchbox-Cartons-Are-Made-Captions.srt",
+          "role": "captions",
+          "size": 3105,
+          "sha256": "8113f703fd8a7d3643fd6430a694087d377e029b935343a6acde1c20633dd3d0",
+          "episode": 397,
+          "zip_path": "397/Engineering-Mysteries-397-How-Sliding-Matchbox-Cartons-Are-Made-Captions.srt",
+          "url": "media/397/Engineering-Mysteries-397-How-Sliding-Matchbox-Cartons-Are-Made-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-397-How-Sliding-Matchbox-Cartons-Are-Made-Credits.txt",
+          "role": "credits",
+          "size": 1866,
+          "sha256": "3e16f77921af7e3c137832ae13b06144b44dcc8e6fe7774de62530988dc2d4d8",
+          "episode": 397,
+          "zip_path": "397/Engineering-Mysteries-397-How-Sliding-Matchbox-Cartons-Are-Made-Credits.txt",
+          "url": "media/397/Engineering-Mysteries-397-How-Sliding-Matchbox-Cartons-Are-Made-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-397-How-Sliding-Matchbox-Cartons-Are-Made-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 405057,
+          "sha256": "71163fa7acdd6aba1971d344ce1b46dffc278c7fceaa35446e682459ea9937f9",
+          "episode": 397,
+          "zip_path": "397/Engineering-Mysteries-397-How-Sliding-Matchbox-Cartons-Are-Made-Thumbnail.jpg",
+          "url": "media/397/Engineering-Mysteries-397-How-Sliding-Matchbox-Cartons-Are-Made-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-397-How-Sliding-Matchbox-Cartons-Are-Made-YouTube.txt",
+          "role": "youtube",
+          "size": 2235,
+          "sha256": "293f058eaa8c2bede5ff088934e38ad7196f2a5b7682f68eb22b3e70ee5eb8af",
+          "episode": 397,
+          "zip_path": "397/Engineering-Mysteries-397-How-Sliding-Matchbox-Cartons-Are-Made-YouTube.txt",
+          "url": "media/397/Engineering-Mysteries-397-How-Sliding-Matchbox-Cartons-Are-Made-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-397-How-Sliding-Matchbox-Cartons-Are-Made.mp4",
+          "role": "video",
+          "size": 8951303,
+          "sha256": "c35338092136d4b3a6229dcdc98a0175517fc3ad746cd72b092120ef61856196",
+          "episode": 397,
+          "zip_path": "397/Engineering-Mysteries-397-How-Sliding-Matchbox-Cartons-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-397-How-Sliding-Matchbox-Cartons-Are-Made.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-397-How-Sliding-Matchbox-Cartons-Are-Made.mp4",
+      "sha256": "c35338092136d4b3a6229dcdc98a0175517fc3ad746cd72b092120ef61856196",
+      "bytes": 8951303,
+      "thumbnail": "media/397/Engineering-Mysteries-397-How-Sliding-Matchbox-Cartons-Are-Made-Thumbnail.jpg"
+    },
+    {
+      "number": 398,
+      "title": "How Cornstarch Can Become PLA Plastic",
+      "description": "How plant-derived starch is converted to fermentable sugars, which become lactic acid and ultimately polylactide polymer. Actual maize, cornstarch, PLA cup and filament examples accompany conceptual diagrams and a labelled chemical illustration. Compostability depends on product certification and suitable local facilities.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 9435234,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-398-How-Cornstarch-Can-Become-PLA-Plastic-Captions.srt",
+          "role": "captions",
+          "size": 3492,
+          "sha256": "e9191879d5ccc9e17fcbcac858709465809f54586ee1123c20a582744e1ee2a4",
+          "episode": 398,
+          "zip_path": "398/Engineering-Mysteries-398-How-Cornstarch-Can-Become-PLA-Plastic-Captions.srt",
+          "url": "media/398/Engineering-Mysteries-398-How-Cornstarch-Can-Become-PLA-Plastic-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-398-How-Cornstarch-Can-Become-PLA-Plastic-Credits.txt",
+          "role": "credits",
+          "size": 1694,
+          "sha256": "57f72190e2793c0982a833a0c9c1d3fb2442d81e0b40f1a3016d50cdead9487b",
+          "episode": 398,
+          "zip_path": "398/Engineering-Mysteries-398-How-Cornstarch-Can-Become-PLA-Plastic-Credits.txt",
+          "url": "media/398/Engineering-Mysteries-398-How-Cornstarch-Can-Become-PLA-Plastic-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-398-How-Cornstarch-Can-Become-PLA-Plastic-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 413547,
+          "sha256": "ceab4a78e3f967c2982da0ae3cacf8ce2f890f3d582733a4e79ab4d9f5cc03bc",
+          "episode": 398,
+          "zip_path": "398/Engineering-Mysteries-398-How-Cornstarch-Can-Become-PLA-Plastic-Thumbnail.jpg",
+          "url": "media/398/Engineering-Mysteries-398-How-Cornstarch-Can-Become-PLA-Plastic-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-398-How-Cornstarch-Can-Become-PLA-Plastic-YouTube.txt",
+          "role": "youtube",
+          "size": 2114,
+          "sha256": "d6a27fec510ef245ffcde7fcc853fa59536500cd28c1931cfdff294cdb94d472",
+          "episode": 398,
+          "zip_path": "398/Engineering-Mysteries-398-How-Cornstarch-Can-Become-PLA-Plastic-YouTube.txt",
+          "url": "media/398/Engineering-Mysteries-398-How-Cornstarch-Can-Become-PLA-Plastic-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-398-How-Cornstarch-Can-Become-PLA-Plastic.mp4",
+          "role": "video",
+          "size": 9014387,
+          "sha256": "d73cc09385d34bbc726f2fdc5c189437b591cdfd568e0252af3f36e855ade982",
+          "episode": 398,
+          "zip_path": "398/Engineering-Mysteries-398-How-Cornstarch-Can-Become-PLA-Plastic.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-398-How-Cornstarch-Can-Become-PLA-Plastic.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-398-How-Cornstarch-Can-Become-PLA-Plastic.mp4",
+      "sha256": "d73cc09385d34bbc726f2fdc5c189437b591cdfd568e0252af3f36e855ade982",
+      "bytes": 9014387,
+      "thumbnail": "media/398/Engineering-Mysteries-398-How-Cornstarch-Can-Become-PLA-Plastic-Thumbnail.jpg"
+    },
+    {
+      "number": 399,
+      "title": "Why Tram Rails Disappear Into City Streets",
+      "description": "Real tram footage, actual Toronto grooved rail cross section, street tracks and construction photos. General engineering explanation, not a guide to rail construction or modification.",
+      "category": "Transport",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 61908677,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-399-Captions.srt",
+          "role": "captions",
+          "size": 2826,
+          "sha256": "6016fdea879a6e727e49ac74af8263f19fc72e3c43309e8c855d44285d1b267f",
+          "episode": 399,
+          "zip_path": "399/Engineering-Mysteries-399-Captions.srt",
+          "url": "media/399/Engineering-Mysteries-399-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-399-Credits.txt",
+          "role": "credits",
+          "size": 2878,
+          "sha256": "6dccf5f3f983ee1f42ce0708ff23f1f33a8eea7ac8198a0155a1bd11b6416199",
+          "episode": 399,
+          "zip_path": "399/Engineering-Mysteries-399-Credits.txt",
+          "url": "media/399/Engineering-Mysteries-399-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-399-Narration.txt",
+          "role": "narration",
+          "size": 1625,
+          "sha256": "e6573afbbdcc5d9a4a2fd8754c60f3e865fad6a4b1eee7da6dad0a4886b9e171",
+          "episode": 399,
+          "zip_path": "399/Engineering-Mysteries-399-Narration.txt",
+          "url": "media/399/Engineering-Mysteries-399-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-399-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 718532,
+          "sha256": "d4d118b330bf80e2197225a8f81b587cc959a0ee236daf1345c37979b53b6903",
+          "episode": 399,
+          "zip_path": "399/Engineering-Mysteries-399-Thumbnail.jpg",
+          "url": "media/399/Engineering-Mysteries-399-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-399-Why-Tram-Rails-Disappear-Into-City-Streets.mp4",
+          "role": "video",
+          "size": 61179988,
+          "sha256": "eb83cee9448e5c92ad12bb1a42d74d6e581c6561d65dd6b23eaf1651a33c4935",
+          "episode": 399,
+          "zip_path": "399/Engineering-Mysteries-399-Why-Tram-Rails-Disappear-Into-City-Streets.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-399-Why-Tram-Rails-Disappear-Into-City-Streets.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-399-YouTube.txt",
+          "role": "youtube",
+          "size": 2828,
+          "sha256": "4e07272641ced13ecd568882430652ae022736da9709deda0ea7a9707a75c96e",
+          "episode": 399,
+          "zip_path": "399/Engineering-Mysteries-399-YouTube.txt",
+          "url": "media/399/Engineering-Mysteries-399-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-399-Why-Tram-Rails-Disappear-Into-City-Streets.mp4",
+      "sha256": "eb83cee9448e5c92ad12bb1a42d74d6e581c6561d65dd6b23eaf1651a33c4935",
+      "bytes": 61179988,
+      "thumbnail": "media/399/Engineering-Mysteries-399-Thumbnail.jpg"
+    },
+    {
+      "number": 400,
+      "title": "The Two-Level Nanjing Yangtze River Bridge",
+      "description": "Exact current and historical bridge photos, Nanjing municipal archive documented construction facts, original conceptual deck and historic timeline diagrams. No unverified construction photo or operational specifications.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 19712674,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-400-Captions.srt",
+          "role": "captions",
+          "size": 2961,
+          "sha256": "2321c32b45bad6797aced5f537f5ee3f5520538bbff0e697851572ede0c3a652",
+          "episode": 400,
+          "zip_path": "400/Engineering-Mysteries-400-Captions.srt",
+          "url": "media/400/Engineering-Mysteries-400-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-400-Credits.txt",
+          "role": "credits",
+          "size": 2569,
+          "sha256": "2339f1e66974771198c5ffb42546e304aa29f308743e7c27cc33ec86c975b44c",
+          "episode": 400,
+          "zip_path": "400/Engineering-Mysteries-400-Credits.txt",
+          "url": "media/400/Engineering-Mysteries-400-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-400-Narration.txt",
+          "role": "narration",
+          "size": 1692,
+          "sha256": "eadd6e7a80e887c849c2125b9f24e11cf5055f36555ecd6d20448dffa5d78a91",
+          "episode": 400,
+          "zip_path": "400/Engineering-Mysteries-400-Narration.txt",
+          "url": "media/400/Engineering-Mysteries-400-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-400-The-Two-Level-Nanjing-Yangtze-River-Bridge.mp4",
+          "role": "video",
+          "size": 18844657,
+          "sha256": "0a095ea742c19c2ca4df8b64b48e0fedb97dae345d1964f8dc3d6d3385eb1e36",
+          "episode": 400,
+          "zip_path": "400/Engineering-Mysteries-400-The-Two-Level-Nanjing-Yangtze-River-Bridge.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-400-The-Two-Level-Nanjing-Yangtze-River-Bridge.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-400-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 858238,
+          "sha256": "28dbf2158c792a497caa78a1306e2b4d6db94b7f5a288f63109059f4ec0666fc",
+          "episode": 400,
+          "zip_path": "400/Engineering-Mysteries-400-Thumbnail.jpg",
+          "url": "media/400/Engineering-Mysteries-400-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-400-YouTube.txt",
+          "role": "youtube",
+          "size": 2557,
+          "sha256": "056df323412cb2d654e2efa1fe42c96625adac8e0109625c1491588410d77845",
+          "episode": 400,
+          "zip_path": "400/Engineering-Mysteries-400-YouTube.txt",
+          "url": "media/400/Engineering-Mysteries-400-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-400-The-Two-Level-Nanjing-Yangtze-River-Bridge.mp4",
+      "sha256": "0a095ea742c19c2ca4df8b64b48e0fedb97dae345d1964f8dc3d6d3385eb1e36",
+      "bytes": 18844657,
+      "thumbnail": "media/400/Engineering-Mysteries-400-Thumbnail.jpg"
+    },
+    {
+      "number": 401,
+      "title": "Why Your Laptop Screen Stays Where You Leave It",
+      "description": "Real laptop hinge parts, display assembly and opening footage with original conceptual torque/friction explanations. Not a repair guide, no claim all models use the same internal design.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 22136375,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-401-Captions.srt",
+          "role": "captions",
+          "size": 2749,
+          "sha256": "45878991ee52cbc088df49e1a830eaeab5441b5ac7f51d4e6ea0dda57a99b900",
+          "episode": 401,
+          "zip_path": "401/Engineering-Mysteries-401-Captions.srt",
+          "url": "media/401/Engineering-Mysteries-401-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-401-Credits.txt",
+          "role": "credits",
+          "size": 2330,
+          "sha256": "f393ba196e658dc5e01ffefa66891e48cff5156169ea7a0e26a77b3667ce7d1a",
+          "episode": 401,
+          "zip_path": "401/Engineering-Mysteries-401-Credits.txt",
+          "url": "media/401/Engineering-Mysteries-401-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-401-Narration.txt",
+          "role": "narration",
+          "size": 1548,
+          "sha256": "39bd1d38443774226af14cc5967b8503778af1de5929490c4cd86228ad479552",
+          "episode": 401,
+          "zip_path": "401/Engineering-Mysteries-401-Narration.txt",
+          "url": "media/401/Engineering-Mysteries-401-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-401-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 639023,
+          "sha256": "a06a1d92294272d09557923ea778d7f9d8cf8179a858b298cbf89f7b04da8e92",
+          "episode": 401,
+          "zip_path": "401/Engineering-Mysteries-401-Thumbnail.jpg",
+          "url": "media/401/Engineering-Mysteries-401-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-401-Why-A-Laptop-Screen-Stays-At-An-Angle.mp4",
+          "role": "video",
+          "size": 21488442,
+          "sha256": "1b7bcb25562bd0c55c0c7893c2e3dbd45fdecfcee070d293c986dd77837a49b1",
+          "episode": 401,
+          "zip_path": "401/Engineering-Mysteries-401-Why-A-Laptop-Screen-Stays-At-An-Angle.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-401-Why-A-Laptop-Screen-Stays-At-An-Angle.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-401-YouTube.txt",
+          "role": "youtube",
+          "size": 2283,
+          "sha256": "cfa19affdc124cc673590b8ab179f4214ada98b148504c089431e01bbaffc6e4",
+          "episode": 401,
+          "zip_path": "401/Engineering-Mysteries-401-YouTube.txt",
+          "url": "media/401/Engineering-Mysteries-401-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-401-Why-A-Laptop-Screen-Stays-At-An-Angle.mp4",
+      "sha256": "1b7bcb25562bd0c55c0c7893c2e3dbd45fdecfcee070d293c986dd77837a49b1",
+      "bytes": 21488442,
+      "thumbnail": "media/401/Engineering-Mysteries-401-Thumbnail.jpg"
+    },
+    {
+      "number": 402,
+      "title": "How Aluminum Window Frames Are Extruded",
+      "description": "Actual aluminum extrusion machine, real die and profile photographs, exact window section, footage of aluminum processing (generic context); original simplified extrusion and window assembly explanations.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 20546229,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-402-Captions.srt",
+          "role": "captions",
+          "size": 3008,
+          "sha256": "930523c5ff58942f0eb641854a30df8f4c8349d6c4b9234ab87ac8ff7ec82e8f",
+          "episode": 402,
+          "zip_path": "402/Engineering-Mysteries-402-Captions.srt",
+          "url": "media/402/Engineering-Mysteries-402-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-402-Credits.txt",
+          "role": "credits",
+          "size": 2398,
+          "sha256": "04942f221a0f200faf7a6cf57ea0fa139d5ac64a29692e4f51f09c8091473efe",
+          "episode": 402,
+          "zip_path": "402/Engineering-Mysteries-402-Credits.txt",
+          "url": "media/402/Engineering-Mysteries-402-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-402-How-Aluminum-Window-Frames-Are-Extruded.mp4",
+          "role": "video",
+          "size": 19979672,
+          "sha256": "67a2841a9a3631d6eee698de522bc98e6db4a15e9905b25b6cbf05c598dd59ad",
+          "episode": 402,
+          "zip_path": "402/Engineering-Mysteries-402-How-Aluminum-Window-Frames-Are-Extruded.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-402-How-Aluminum-Window-Frames-Are-Extruded.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-402-Narration.txt",
+          "role": "narration",
+          "size": 1739,
+          "sha256": "f6171aa8f7cad5fffde82bcdbc3eab837338bd60897ee5a7cbabeaa9012d33d9",
+          "episode": 402,
+          "zip_path": "402/Engineering-Mysteries-402-Narration.txt",
+          "url": "media/402/Engineering-Mysteries-402-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-402-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 557043,
+          "sha256": "3c00ad2974236f11439c5ec39fc4408c1608561d28cd7585920ea945b60767c7",
+          "episode": 402,
+          "zip_path": "402/Engineering-Mysteries-402-Thumbnail.jpg",
+          "url": "media/402/Engineering-Mysteries-402-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-402-YouTube.txt",
+          "role": "youtube",
+          "size": 2369,
+          "sha256": "03f9e4c293fa7a7c22543685c5a0c851c4eb94d45107c975a01d8c2db9782c47",
+          "episode": 402,
+          "zip_path": "402/Engineering-Mysteries-402-YouTube.txt",
+          "url": "media/402/Engineering-Mysteries-402-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-402-How-Aluminum-Window-Frames-Are-Extruded.mp4",
+      "sha256": "67a2841a9a3631d6eee698de522bc98e6db4a15e9905b25b6cbf05c598dd59ad",
+      "bytes": 19979672,
+      "thumbnail": "media/402/Engineering-Mysteries-402-Thumbnail.jpg"
+    },
+    {
+      "number": 403,
+      "title": "How Orange Peels Become the Ingredient That Sets Jam",
+      "description": "Real credited photographs and explicitly labelled conceptual illustrations explain the engineering behind this story.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17557338,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-403-Captions.srt",
+          "role": "captions",
+          "size": 2943,
+          "sha256": "a7f94f46331b0f8b0c958c95003945bf727688a34ce0c5344947d068eaf41498",
+          "episode": 403,
+          "zip_path": "403/Engineering-Mysteries-403-Captions.srt",
+          "url": "media/403/Engineering-Mysteries-403-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-403-Credits.txt",
+          "role": "credits",
+          "size": 2775,
+          "sha256": "0ac32d2a503a2030fad8761c92e7facbfd7e9e3c02ca75eb876005787f83161d",
+          "episode": 403,
+          "zip_path": "403/Engineering-Mysteries-403-Credits.txt",
+          "url": "media/403/Engineering-Mysteries-403-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-403-Narration.txt",
+          "role": "narration",
+          "size": 1810,
+          "sha256": "6fd3fa266740d1d9ea81294ecd495c7292040abaf234ea3979fcb4f94b9fed01",
+          "episode": 403,
+          "zip_path": "403/Engineering-Mysteries-403-Narration.txt",
+          "url": "media/403/Engineering-Mysteries-403-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-403-Orange-Peel-to-Food-Pectin.mp4",
+          "role": "video",
+          "size": 17070064,
+          "sha256": "ef5e8a72d29da028ba8fb6d6d5ab75263cb768216695b09dceb2672e394f5009",
+          "episode": 403,
+          "zip_path": "403/Engineering-Mysteries-403-Orange-Peel-to-Food-Pectin.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-403-Orange-Peel-to-Food-Pectin.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-403-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 477169,
+          "sha256": "075e16195d044ca619bd3326baf120dd55490866076931629a30f7ad3cbf9867",
+          "episode": 403,
+          "zip_path": "403/Engineering-Mysteries-403-Thumbnail.jpg",
+          "url": "media/403/Engineering-Mysteries-403-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-403-YouTube.txt",
+          "role": "youtube",
+          "size": 2577,
+          "sha256": "a2b71e48b080d244bda335be796bda24cdad74da8a7763995e87814707f93a8d",
+          "episode": 403,
+          "zip_path": "403/Engineering-Mysteries-403-YouTube.txt",
+          "url": "media/403/Engineering-Mysteries-403-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-403-Orange-Peel-to-Food-Pectin.mp4",
+      "sha256": "ef5e8a72d29da028ba8fb6d6d5ab75263cb768216695b09dceb2672e394f5009",
+      "bytes": 17070064,
+      "thumbnail": "media/403/Engineering-Mysteries-403-Thumbnail.jpg"
+    },
+    {
+      "number": 404,
+      "title": "How Long Road Tunnels Keep Their Air Moving",
+      "description": "Real credited photographs and explicitly labelled conceptual illustrations explain the engineering behind this story.",
+      "category": "Transport",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17388019,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-404-Captions.srt",
+          "role": "captions",
+          "size": 2953,
+          "sha256": "09d1dc19ac05aeb1a8d9ceb5a168db4c91d512cf2ca4a58b3ad704226b262e59",
+          "episode": 404,
+          "zip_path": "404/Engineering-Mysteries-404-Captions.srt",
+          "url": "media/404/Engineering-Mysteries-404-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-404-Credits.txt",
+          "role": "credits",
+          "size": 3080,
+          "sha256": "01643bbc05b536bb75c1e6843609614b083981893b338b749c00199fe03e0392",
+          "episode": 404,
+          "zip_path": "404/Engineering-Mysteries-404-Credits.txt",
+          "url": "media/404/Engineering-Mysteries-404-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-404-Narration.txt",
+          "role": "narration",
+          "size": 1786,
+          "sha256": "f3920b08a9d4a34323a6a5568b4e1219b5b389749e61f50c6fd2788d7bdbcc08",
+          "episode": 404,
+          "zip_path": "404/Engineering-Mysteries-404-Narration.txt",
+          "url": "media/404/Engineering-Mysteries-404-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-404-Road-Tunnel-Ventilation-Airflow.mp4",
+          "role": "video",
+          "size": 16833683,
+          "sha256": "471698b109ee1e87652aeb997692f51b83f395b049afa2413f603dfe5acc529e",
+          "episode": 404,
+          "zip_path": "404/Engineering-Mysteries-404-Road-Tunnel-Ventilation-Airflow.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-404-Road-Tunnel-Ventilation-Airflow.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-404-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 543636,
+          "sha256": "f54d7ce86fe2f70a1d0e191dcd7e5b62f51adf1cd1288d0665c98353166e586f",
+          "episode": 404,
+          "zip_path": "404/Engineering-Mysteries-404-Thumbnail.jpg",
+          "url": "media/404/Engineering-Mysteries-404-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-404-YouTube.txt",
+          "role": "youtube",
+          "size": 2881,
+          "sha256": "88334f23df9372bad2b9e304e794d84ea49ebe1d9f24358212a109b66b8e16ea",
+          "episode": 404,
+          "zip_path": "404/Engineering-Mysteries-404-YouTube.txt",
+          "url": "media/404/Engineering-Mysteries-404-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-404-Road-Tunnel-Ventilation-Airflow.mp4",
+      "sha256": "471698b109ee1e87652aeb997692f51b83f395b049afa2413f603dfe5acc529e",
+      "bytes": 16833683,
+      "thumbnail": "media/404/Engineering-Mysteries-404-Thumbnail.jpg"
+    },
+    {
+      "number": 405,
+      "title": "Netherlands: How Rotterdam Reused a Century-Old Railway Viaduct",
+      "description": "Real credited photographs and explicitly labelled conceptual illustrations explain the engineering behind this story.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 22622065,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-405-Captions.srt",
+          "role": "captions",
+          "size": 2791,
+          "sha256": "4a154c26581686e18853eab78064f92cbd9bfa6e22dbe5e842910b0ef3446d59",
+          "episode": 405,
+          "zip_path": "405/Engineering-Mysteries-405-Captions.srt",
+          "url": "media/405/Engineering-Mysteries-405-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-405-Credits.txt",
+          "role": "credits",
+          "size": 4723,
+          "sha256": "229a80c5b822e9e04c54f3e85d7d9c02f697b8136079527ac63fb78ae2843f70",
+          "episode": 405,
+          "zip_path": "405/Engineering-Mysteries-405-Credits.txt",
+          "url": "media/405/Engineering-Mysteries-405-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-405-Narration.txt",
+          "role": "narration",
+          "size": 1726,
+          "sha256": "e70badee20b64b6486cb2fe10fc6aeb4d44c917482fff83d48251d7753747712",
+          "episode": 405,
+          "zip_path": "405/Engineering-Mysteries-405-Narration.txt",
+          "url": "media/405/Engineering-Mysteries-405-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-405-Netherlands-Rotterdam-Hofbogen-Railway-Reuse.mp4",
+          "role": "video",
+          "size": 21786701,
+          "sha256": "9c2498370713cd055ac8dc06242746202f2685622772eef38397dc45fcb4548b",
+          "episode": 405,
+          "zip_path": "405/Engineering-Mysteries-405-Netherlands-Rotterdam-Hofbogen-Railway-Reuse.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-405-Netherlands-Rotterdam-Hofbogen-Railway-Reuse.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-405-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 821588,
+          "sha256": "7fe4b780e31dc14b4035f633f8925fcdf16b5d904359c06434f7965f5f269c19",
+          "episode": 405,
+          "zip_path": "405/Engineering-Mysteries-405-Thumbnail.jpg",
+          "url": "media/405/Engineering-Mysteries-405-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-405-YouTube.txt",
+          "role": "youtube",
+          "size": 4536,
+          "sha256": "dc355955b534d7d0e1ea7f3570b92f1c1c5e3989ca7d85aef41455c748b5aebb",
+          "episode": 405,
+          "zip_path": "405/Engineering-Mysteries-405-YouTube.txt",
+          "url": "media/405/Engineering-Mysteries-405-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-405-Netherlands-Rotterdam-Hofbogen-Railway-Reuse.mp4",
+      "sha256": "9c2498370713cd055ac8dc06242746202f2685622772eef38397dc45fcb4548b",
+      "bytes": 21786701,
+      "thumbnail": "media/405/Engineering-Mysteries-405-Thumbnail.jpg"
+    },
+    {
+      "number": 406,
+      "title": "Why Clothes Irons Have Dozens of Tiny Holes",
+      "description": "Real credited photographs and explicitly labelled conceptual illustrations explain the engineering behind this story.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 15077907,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-406-Captions.srt",
+          "role": "captions",
+          "size": 2734,
+          "sha256": "b3685f4cb98e33a42fc28b3e4ff3482a1f6da15f43b4673720ef9b4047eadfef",
+          "episode": 406,
+          "zip_path": "406/Engineering-Mysteries-406-Captions.srt",
+          "url": "media/406/Engineering-Mysteries-406-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-406-Credits.txt",
+          "role": "credits",
+          "size": 2979,
+          "sha256": "40bfdbadb16369b8d34f76526eb9212a83c5f8c4af662615595f82f3577d7120",
+          "episode": 406,
+          "zip_path": "406/Engineering-Mysteries-406-Credits.txt",
+          "url": "media/406/Engineering-Mysteries-406-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-406-Narration.txt",
+          "role": "narration",
+          "size": 1703,
+          "sha256": "7520c36b962c09bd4a045f6f65ef110e6fccb2ad0fe4b3c94fe3812218850a4c",
+          "episode": 406,
+          "zip_path": "406/Engineering-Mysteries-406-Narration.txt",
+          "url": "media/406/Engineering-Mysteries-406-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-406-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 393017,
+          "sha256": "f1bd2c0aa64800d077ee5609644b626a807fc9ce19ef8318120d87f9bb1d409d",
+          "episode": 406,
+          "zip_path": "406/Engineering-Mysteries-406-Thumbnail.jpg",
+          "url": "media/406/Engineering-Mysteries-406-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-406-Why-Steam-Irons-Have-Holes.mp4",
+          "role": "video",
+          "size": 14674686,
+          "sha256": "76c0042e1fb2cdcbebda65f7389d158e7eab647547ad200d7c677ba0217b27f5",
+          "episode": 406,
+          "zip_path": "406/Engineering-Mysteries-406-Why-Steam-Irons-Have-Holes.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-406-Why-Steam-Irons-Have-Holes.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-406-YouTube.txt",
+          "role": "youtube",
+          "size": 2788,
+          "sha256": "2cab384e85dfeb371752abe9e802651cf7178775443b99075395615aedb7d215",
+          "episode": 406,
+          "zip_path": "406/Engineering-Mysteries-406-YouTube.txt",
+          "url": "media/406/Engineering-Mysteries-406-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-406-Why-Steam-Irons-Have-Holes.mp4",
+      "sha256": "76c0042e1fb2cdcbebda65f7389d158e7eab647547ad200d7c677ba0217b27f5",
+      "bytes": 14674686,
+      "thumbnail": "media/406/Engineering-Mysteries-406-Thumbnail.jpg"
+    },
+    {
+      "number": 407,
+      "title": "How Spark Plugs Are Made From Ceramic and Steel",
+      "description": "Industrial spark-plug manufacturing from alumina ceramic insulator and steel shell, using documented BERU and NGK processes. Actual modern and historic plugs and dissection photographs accompany original labelled diagrams; no modification instructions or ignition demonstrations.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 9197602,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-407-How-Spark-Plugs-Are-Made-From-Ceramic-and-Steel-Captions.srt",
+          "role": "captions",
+          "size": 3342,
+          "sha256": "7f40c1804974e437134c8267d7dc3184f734ae409f9f70f76c10400107cba334",
+          "episode": 407,
+          "zip_path": "407/Engineering-Mysteries-407-How-Spark-Plugs-Are-Made-From-Ceramic-and-Steel-Captions.srt",
+          "url": "media/407/Engineering-Mysteries-407-How-Spark-Plugs-Are-Made-From-Ceramic-and-Steel-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-407-How-Spark-Plugs-Are-Made-From-Ceramic-and-Steel-Credits.txt",
+          "role": "credits",
+          "size": 1798,
+          "sha256": "ab1ba5d0ac296768737f770f505f025191773c95fa4680758f28983539be9827",
+          "episode": 407,
+          "zip_path": "407/Engineering-Mysteries-407-How-Spark-Plugs-Are-Made-From-Ceramic-and-Steel-Credits.txt",
+          "url": "media/407/Engineering-Mysteries-407-How-Spark-Plugs-Are-Made-From-Ceramic-and-Steel-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-407-How-Spark-Plugs-Are-Made-From-Ceramic-and-Steel-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 235448,
+          "sha256": "42d287f1f706d04827e86bb14fa875043d1f8b3c8c7e70240ff68c39365ba67b",
+          "episode": 407,
+          "zip_path": "407/Engineering-Mysteries-407-How-Spark-Plugs-Are-Made-From-Ceramic-and-Steel-Thumbnail.jpg",
+          "url": "media/407/Engineering-Mysteries-407-How-Spark-Plugs-Are-Made-From-Ceramic-and-Steel-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-407-How-Spark-Plugs-Are-Made-From-Ceramic-and-Steel-YouTube.txt",
+          "role": "youtube",
+          "size": 2183,
+          "sha256": "5e063058548fd27a7517c0df23ae11e5f5bad2be73901923d223fd0a1e1e49f8",
+          "episode": 407,
+          "zip_path": "407/Engineering-Mysteries-407-How-Spark-Plugs-Are-Made-From-Ceramic-and-Steel-YouTube.txt",
+          "url": "media/407/Engineering-Mysteries-407-How-Spark-Plugs-Are-Made-From-Ceramic-and-Steel-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-407-How-Spark-Plugs-Are-Made-From-Ceramic-and-Steel.mp4",
+          "role": "video",
+          "size": 8954831,
+          "sha256": "5fc4e8637dce3e3e1631695aca148bd9754ff9aa069c64ed2adf9533ce28becc",
+          "episode": 407,
+          "zip_path": "407/Engineering-Mysteries-407-How-Spark-Plugs-Are-Made-From-Ceramic-and-Steel.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-407-How-Spark-Plugs-Are-Made-From-Ceramic-and-Steel.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-407-How-Spark-Plugs-Are-Made-From-Ceramic-and-Steel.mp4",
+      "sha256": "5fc4e8637dce3e3e1631695aca148bd9754ff9aa069c64ed2adf9533ce28becc",
+      "bytes": 8954831,
+      "thumbnail": "media/407/Engineering-Mysteries-407-How-Spark-Plugs-Are-Made-From-Ceramic-and-Steel-Thumbnail.jpg"
+    },
+    {
+      "number": 408,
+      "title": "How Citrus Peels Become Aromatic Essential Oils",
+      "description": "Commercial citrus-peel essential oil recovery through cold expression, collection and physical separation. Actual citrus peel, packhouse and processing imagery and citrus essential oil vials are labelled accurately; no claim of a specific extraction method for the photographed oil samples.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 9293152,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-408-How-Citrus-Peels-Become-Aromatic-Essential-Oils-Captions.srt",
+          "role": "captions",
+          "size": 3285,
+          "sha256": "b8758b9f9b38fee960456a2d83841b07d120e1714207987d3a6c73c7e116e9a5",
+          "episode": 408,
+          "zip_path": "408/Engineering-Mysteries-408-How-Citrus-Peels-Become-Aromatic-Essential-Oils-Captions.srt",
+          "url": "media/408/Engineering-Mysteries-408-How-Citrus-Peels-Become-Aromatic-Essential-Oils-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-408-How-Citrus-Peels-Become-Aromatic-Essential-Oils-Credits.txt",
+          "role": "credits",
+          "size": 2081,
+          "sha256": "2a7ba034824f602f1878fe8626f269c9d335bbc79557c08971786c5f8ce33cc6",
+          "episode": 408,
+          "zip_path": "408/Engineering-Mysteries-408-How-Citrus-Peels-Become-Aromatic-Essential-Oils-Credits.txt",
+          "url": "media/408/Engineering-Mysteries-408-How-Citrus-Peels-Become-Aromatic-Essential-Oils-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-408-How-Citrus-Peels-Become-Aromatic-Essential-Oils-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 283999,
+          "sha256": "ee6dc4ac58e15ec07003decc93a5b52ae330fd83c304b898e01e58e3121cc526",
+          "episode": 408,
+          "zip_path": "408/Engineering-Mysteries-408-How-Citrus-Peels-Become-Aromatic-Essential-Oils-Thumbnail.jpg",
+          "url": "media/408/Engineering-Mysteries-408-How-Citrus-Peels-Become-Aromatic-Essential-Oils-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-408-How-Citrus-Peels-Become-Aromatic-Essential-Oils-YouTube.txt",
+          "role": "youtube",
+          "size": 2477,
+          "sha256": "256ed03e9cd494893793a6dac878bcdeb99946fcf931a7dfe9d73e500a14a7c4",
+          "episode": 408,
+          "zip_path": "408/Engineering-Mysteries-408-How-Citrus-Peels-Become-Aromatic-Essential-Oils-YouTube.txt",
+          "url": "media/408/Engineering-Mysteries-408-How-Citrus-Peels-Become-Aromatic-Essential-Oils-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-408-How-Citrus-Peels-Become-Aromatic-Essential-Oils.mp4",
+          "role": "video",
+          "size": 9001310,
+          "sha256": "742480e39e49999616db21cb1d9bb4cd4527faf91dca2bdafb07b29857c6d230",
+          "episode": 408,
+          "zip_path": "408/Engineering-Mysteries-408-How-Citrus-Peels-Become-Aromatic-Essential-Oils.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-408-How-Citrus-Peels-Become-Aromatic-Essential-Oils.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-408-How-Citrus-Peels-Become-Aromatic-Essential-Oils.mp4",
+      "sha256": "742480e39e49999616db21cb1d9bb4cd4527faf91dca2bdafb07b29857c6d230",
+      "bytes": 9001310,
+      "thumbnail": "media/408/Engineering-Mysteries-408-How-Citrus-Peels-Become-Aromatic-Essential-Oils-Thumbnail.jpg"
+    },
+    {
+      "number": 409,
+      "title": "How Traffic Lights Respond to Waiting Cars",
+      "description": "Ordinary public traffic signals may operate with fixed timing or demand-responsive control. General detector concepts and public traffic photos explain the distinction, with no signal manipulation, bypass, configuration or detector placement instructions.",
+      "category": "Transport",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 7373066,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-409-How-Traffic-Lights-Respond-to-Waiting-Cars-Captions.srt",
+          "role": "captions",
+          "size": 3335,
+          "sha256": "10dc78c5eec4b42f77b6821aaa6bc81a458e91bed1a63a81a5752bbaa3ee2ed4",
+          "episode": 409,
+          "zip_path": "409/Engineering-Mysteries-409-How-Traffic-Lights-Respond-to-Waiting-Cars-Captions.srt",
+          "url": "media/409/Engineering-Mysteries-409-How-Traffic-Lights-Respond-to-Waiting-Cars-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-409-How-Traffic-Lights-Respond-to-Waiting-Cars-Credits.txt",
+          "role": "credits",
+          "size": 1704,
+          "sha256": "7e71f87748e85d9f83a02a33ab6ad77bbdb5ee1c3487f934b2e6babfb3fc6ea8",
+          "episode": 409,
+          "zip_path": "409/Engineering-Mysteries-409-How-Traffic-Lights-Respond-to-Waiting-Cars-Credits.txt",
+          "url": "media/409/Engineering-Mysteries-409-How-Traffic-Lights-Respond-to-Waiting-Cars-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-409-How-Traffic-Lights-Respond-to-Waiting-Cars-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 293225,
+          "sha256": "c2f648fcd7c763e6f259f16f9e1c9f7df20bcc7debfa711aa7af39489e5fbc9b",
+          "episode": 409,
+          "zip_path": "409/Engineering-Mysteries-409-How-Traffic-Lights-Respond-to-Waiting-Cars-Thumbnail.jpg",
+          "url": "media/409/Engineering-Mysteries-409-How-Traffic-Lights-Respond-to-Waiting-Cars-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-409-How-Traffic-Lights-Respond-to-Waiting-Cars-YouTube.txt",
+          "role": "youtube",
+          "size": 2060,
+          "sha256": "093f7ffa741d985d990268ecb7869d95b3c5ab2e665b44dec0bc2684355518e6",
+          "episode": 409,
+          "zip_path": "409/Engineering-Mysteries-409-How-Traffic-Lights-Respond-to-Waiting-Cars-YouTube.txt",
+          "url": "media/409/Engineering-Mysteries-409-How-Traffic-Lights-Respond-to-Waiting-Cars-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-409-How-Traffic-Lights-Respond-to-Waiting-Cars.mp4",
+          "role": "video",
+          "size": 7072742,
+          "sha256": "177341df80e8b425f360c64eb42fd96269ba9119347e135e6a91730e29b72744",
+          "episode": 409,
+          "zip_path": "409/Engineering-Mysteries-409-How-Traffic-Lights-Respond-to-Waiting-Cars.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-409-How-Traffic-Lights-Respond-to-Waiting-Cars.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-409-How-Traffic-Lights-Respond-to-Waiting-Cars.mp4",
+      "sha256": "177341df80e8b425f360c64eb42fd96269ba9119347e135e6a91730e29b72744",
+      "bytes": 7072742,
+      "thumbnail": "media/409/Engineering-Mysteries-409-How-Traffic-Lights-Respond-to-Waiting-Cars-Thumbnail.jpg"
+    },
+    {
+      "number": 410,
+      "title": "Netherlands: How the Afsluitdijk Closed an Inland Sea",
+      "description": "The original Afsluitdijk closure combined willow mattress foundations, stone and boulder clay, creating a major separation of water bodies and road connection. Actual historical Rijkswaterstaat archives, NIMH colourised photograph and real public views accompany conceptual illustrations. No operational barriers or gates.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11206122,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-410-Netherlands-How-the-Afsluitdijk-Closed-an-Inland-Sea-Captions.srt",
+          "role": "captions",
+          "size": 3351,
+          "sha256": "db7380f15df5d91a2432095d827e99934190a1103fd854e105b4b30ffab528e2",
+          "episode": 410,
+          "zip_path": "410/Engineering-Mysteries-410-Netherlands-How-the-Afsluitdijk-Closed-an-Inland-Sea-Captions.srt",
+          "url": "media/410/Engineering-Mysteries-410-Netherlands-How-the-Afsluitdijk-Closed-an-Inland-Sea-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-410-Netherlands-How-the-Afsluitdijk-Closed-an-Inland-Sea-Credits.txt",
+          "role": "credits",
+          "size": 2506,
+          "sha256": "8058b93cc266cc12b0f9cabbe92439e2974cec7fa318f96ba470dc9579147590",
+          "episode": 410,
+          "zip_path": "410/Engineering-Mysteries-410-Netherlands-How-the-Afsluitdijk-Closed-an-Inland-Sea-Credits.txt",
+          "url": "media/410/Engineering-Mysteries-410-Netherlands-How-the-Afsluitdijk-Closed-an-Inland-Sea-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-410-Netherlands-How-the-Afsluitdijk-Closed-an-Inland-Sea-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 285843,
+          "sha256": "4144b65669bb0f45a75fca627ed092c02d913f7a2e7ae772154f3bc9b282427a",
+          "episode": 410,
+          "zip_path": "410/Engineering-Mysteries-410-Netherlands-How-the-Afsluitdijk-Closed-an-Inland-Sea-Thumbnail.jpg",
+          "url": "media/410/Engineering-Mysteries-410-Netherlands-How-the-Afsluitdijk-Closed-an-Inland-Sea-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-410-Netherlands-How-the-Afsluitdijk-Closed-an-Inland-Sea-YouTube.txt",
+          "role": "youtube",
+          "size": 2940,
+          "sha256": "5374b4a0ec60de4415438a6432f5de280ae71725711798f164bec93c92caf9bc",
+          "episode": 410,
+          "zip_path": "410/Engineering-Mysteries-410-Netherlands-How-the-Afsluitdijk-Closed-an-Inland-Sea-YouTube.txt",
+          "url": "media/410/Engineering-Mysteries-410-Netherlands-How-the-Afsluitdijk-Closed-an-Inland-Sea-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-410-Netherlands-How-the-Afsluitdijk-Closed-an-Inland-Sea.mp4",
+          "role": "video",
+          "size": 10911482,
+          "sha256": "62495f4697efd4a5ee22aa4e3b286baf412ed437c8d0fa22461c1ba05887d9ba",
+          "episode": 410,
+          "zip_path": "410/Engineering-Mysteries-410-Netherlands-How-the-Afsluitdijk-Closed-an-Inland-Sea.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-410-Netherlands-How-the-Afsluitdijk-Closed-an-Inland-Sea.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-410-Netherlands-How-the-Afsluitdijk-Closed-an-Inland-Sea.mp4",
+      "sha256": "62495f4697efd4a5ee22aa4e3b286baf412ed437c8d0fa22461c1ba05887d9ba",
+      "bytes": 10911482,
+      "thumbnail": "media/410/Engineering-Mysteries-410-Netherlands-How-the-Afsluitdijk-Closed-an-Inland-Sea-Thumbnail.jpg"
+    },
+    {
+      "number": 411,
+      "title": "Why a Measuring Cup Can Give You Different Readings",
+      "description": "Actual kitchen measuring cups and laboratory meniscus photographs with original optical explanations.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 29164868,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-411-Captions.srt",
+          "role": "captions",
+          "size": 2697,
+          "sha256": "78a3ee5afc57cbf34a09cf55a451dcc9e751c323978ab030ca1aa22371e80bd6",
+          "episode": 411,
+          "zip_path": "411/Engineering-Mysteries-411-Captions.srt",
+          "url": "media/411/Engineering-Mysteries-411-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-411-Credits.txt",
+          "role": "credits",
+          "size": 2403,
+          "sha256": "5518e829c8fd6364a1de0f0096ae876662e801e39ca127d3cfbfc5dd3bc6533d",
+          "episode": 411,
+          "zip_path": "411/Engineering-Mysteries-411-Credits.txt",
+          "url": "media/411/Engineering-Mysteries-411-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-411-Measuring-Cup-Parallax.mp4",
+          "role": "video",
+          "size": 28625362,
+          "sha256": "1890bcd9e2779b2bb83b72dd1522d8b6fa54e866c6feec64a0a89a9fc195bb81",
+          "episode": 411,
+          "zip_path": "411/Engineering-Mysteries-411-Measuring-Cup-Parallax.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-411-Measuring-Cup-Parallax.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-411-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 531753,
+          "sha256": "2291e3d652b5d3e5d25745ba969bca100906402857aa1b5e57f49bd6ce048a16",
+          "episode": 411,
+          "zip_path": "411/Engineering-Mysteries-411-Thumbnail.jpg",
+          "url": "media/411/Engineering-Mysteries-411-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-411-YouTube.txt",
+          "role": "youtube",
+          "size": 2653,
+          "sha256": "49cb3420a2377891cdebcd858b8d92a03edeaf135fbfcc79159f88faa9b01bc0",
+          "episode": 411,
+          "zip_path": "411/Engineering-Mysteries-411-YouTube.txt",
+          "url": "media/411/Engineering-Mysteries-411-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-411-Measuring-Cup-Parallax.mp4",
+      "sha256": "1890bcd9e2779b2bb83b72dd1522d8b6fa54e866c6feec64a0a89a9fc195bb81",
+      "bytes": 28625362,
+      "thumbnail": "media/411/Engineering-Mysteries-411-Thumbnail.jpg"
+    },
+    {
+      "number": 412,
+      "title": "How Nylon Cable Ties Are Manufactured",
+      "description": "Real ordinary cable ties with actual injection molding equipment (general comparison), polymer granules, and conceptual factory-process diagrams.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 26611588,
+      "archive": "engineering-mysteries-archive-39",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-412-Captions.srt",
+          "role": "captions",
+          "size": 2712,
+          "sha256": "8027eb4764722d6bd66c6bdd852439945b9e1daaa31d5934a6116517f539937b",
+          "episode": 412,
+          "zip_path": "412/Engineering-Mysteries-412-Captions.srt",
+          "url": "media/412/Engineering-Mysteries-412-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-412-Credits.txt",
+          "role": "credits",
+          "size": 2487,
+          "sha256": "d56bca3744ac4a427e13dade048f775a9c3c6d729041e729ea9ec04b5ef612f4",
+          "episode": 412,
+          "zip_path": "412/Engineering-Mysteries-412-Credits.txt",
+          "url": "media/412/Engineering-Mysteries-412-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-412-How-Nylon-Cable-Ties-Are-Molded.mp4",
+          "role": "video",
+          "size": 26304258,
+          "sha256": "127bd13f5a01d1e2404a30ca98df83f0efbe434c4157cce952720ac655a41890",
+          "episode": 412,
+          "zip_path": "412/Engineering-Mysteries-412-How-Nylon-Cable-Ties-Are-Molded.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-412-How-Nylon-Cable-Ties-Are-Molded.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-412-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 299364,
+          "sha256": "bca57cb396a75d141f217d67ba8991f771ed090206bff6e6e801d15489d6ecfd",
+          "episode": 412,
+          "zip_path": "412/Engineering-Mysteries-412-Thumbnail.jpg",
+          "url": "media/412/Engineering-Mysteries-412-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-412-YouTube.txt",
+          "role": "youtube",
+          "size": 2767,
+          "sha256": "ea2742d38e482a6d2206fdd7575acc04e2b5c267895d4ed4dd8532737029e7c6",
+          "episode": 412,
+          "zip_path": "412/Engineering-Mysteries-412-YouTube.txt",
+          "url": "media/412/Engineering-Mysteries-412-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-39/releases/download/archive-v1/Engineering-Mysteries-412-How-Nylon-Cable-Ties-Are-Molded.mp4",
+      "sha256": "127bd13f5a01d1e2404a30ca98df83f0efbe434c4157cce952720ac655a41890",
+      "bytes": 26304258,
+      "thumbnail": "media/412/Engineering-Mysteries-412-Thumbnail.jpg"
+    }
+  ]
+}
